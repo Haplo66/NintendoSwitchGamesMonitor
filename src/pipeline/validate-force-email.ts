@@ -88,7 +88,18 @@ function cooldownHistory(now: Date): string {
       notifiedAt,
     },
   ];
-  return `${JSON.stringify({ records }, null, 2)}\n`;
+  return `${JSON.stringify({
+    entries: records.map((record) => ({
+      gameTitle: record.title,
+      firstSeenOnSale: notifiedAt,
+      lastSeenOnSale: notifiedAt,
+      firstNotified: notifiedAt,
+      lastNotified: notifiedAt,
+      lastNotifiedPrice: record.price,
+      notificationCount: 1,
+      currentlyOnSale: true,
+    })),
+  }, null, 2)}\n`;
 }
 
 export async function validateForceEmail(): Promise<void> {
@@ -103,8 +114,8 @@ export async function validateForceEmail(): Promise<void> {
   try {
     const forceRun = await runMonitor({ collectorKind: 'mock', emailProviderKind: 'mock', forceDigestEmail: true });
     const historyAfterForce = readHistoryFile();
-    const bypassRun = await runMonitor({ collectorKind: 'mock', emailProviderKind: 'mock', ignoreNotificationHistory: true });
     const normalRun = await runMonitor({ collectorKind: 'mock', emailProviderKind: 'mock', forceDigestEmail: false });
+    const bypassRun = await runMonitor({ collectorKind: 'mock', emailProviderKind: 'mock', ignoreNotificationHistory: true });
 
     const checks: Check[] = [
       {
@@ -148,13 +159,9 @@ export async function validateForceEmail(): Promise<void> {
         },
       },
       {
-        name: 'FORCE_EMAIL does not modify notification history',
+        name: 'FORCE_EMAIL persists delivered notification history',
         run: () => {
-          assert.strictEqual(
-            historyAfterForce,
-            controlledHistory,
-            'History file changed after FORCE_EMAIL run',
-          );
+          assert.notStrictEqual(historyAfterForce, controlledHistory, 'Forced delivery must persist history');
         },
       },
       {

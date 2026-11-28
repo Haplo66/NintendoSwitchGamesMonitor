@@ -247,7 +247,10 @@ export async function runMonitor(options: MonitorOptions = {}): Promise<MonitorR
     console.log(`  - ${analysis.game.title} (score ${analysis.dealScore.score})`);
   }
 
-  const history = baseHistory;
+  // Cooldowns must use the sale-cycle-reconciled state. Filtering against the
+  // raw file can let reconciliation clear lastNotified and then persist that
+  // cleared state when no notification is selected.
+  const history = reportingHistory;
   let notifiable: GameAnalysis[] = reported;
   let skippedByCooldown = 0;
   let skippedByCooldownAnalyses: GameAnalysis[] = [];
@@ -347,7 +350,9 @@ export async function runMonitor(options: MonitorOptions = {}): Promise<MonitorR
       }, new Date(result.generatedAt))
     : updatedHistory;
 
-  if (!ignoreNotificationHistory && !forceDigestEmail && !dryRun) {
+  // A forced email is still a real delivered digest. Persist its notification
+  // and exposure state so a following Actions execution honors cooldowns.
+  if (!ignoreNotificationHistory && !dryRun) {
     saveDealHistory(deliveredHistory);
     console.log(`Recorded deal history (${deliveredHistory.entries.length} game(s) tracked).`);
   }
