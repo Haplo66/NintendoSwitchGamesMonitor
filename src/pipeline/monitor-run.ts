@@ -310,6 +310,7 @@ export async function runMonitor(options: MonitorOptions = {}): Promise<MonitorR
     showPriceWatch: config.notification.dailyDigest.showPriceWatch,
     recommendedFamilyGamesLimit: config.notification.dailyDigest.recommendedFamilyGamesLimit,
     blacklist: config.blacklist,
+    excludedGenres: config.familyProfiles.flatMap((profile) => profile.excludedGenres),
   });
   const html = renderDigestEmail(digest);
 
