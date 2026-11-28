@@ -368,19 +368,6 @@ export function buildDailyDigest(
     (item) => item.status === 'on-sale' || item.status === 'target-reached',
   ).length;
 
-  let biggestDiscountPercent = 0;
-  let biggestDiscountTitle: string | undefined;
-  for (const analysis of analyses) {
-    if (!isOnSale(analysis.game)) {
-      continue;
-    }
-    const percent = calculateDiscountPercent(analysis.game);
-    if (percent > biggestDiscountPercent) {
-      biggestDiscountPercent = percent;
-      biggestDiscountTitle = analysis.game.title;
-    }
-  }
-
   const wishlistAlerts: DigestWishlistAlert[] = reportedAnalyses
     .filter(
       (analysis) =>
@@ -410,7 +397,26 @@ export function buildDailyDigest(
     });
 
   const historicalLows: DigestHistoricalLow[] = reportableAnalyses
-    .filter((analysis) => isOnSale(analysis.game) && isHistoricalLow(result, analysis.game))
+    .filter((analysis) => {
+      const entry = result.dealHistory.entries.find(
+        (candidate) => titleKey(candidate.gameTitle) === titleKey(analysis.game.title),
+      );
+      return (
+        isOnSale(analysis.game) &&
+        isHistoricalLow(result, analysis.game) &&
+        !isDealExposureExpired(
+          entry ?? {
+            gameTitle: analysis.game.title,
+            firstSeenOnSale: result.generatedAt,
+            lastSeenOnSale: result.generatedAt,
+            notificationCount: 0,
+            currentlyOnSale: true,
+          },
+          new Date(result.generatedAt),
+          BEST_DEAL_EXPOSURE_DAYS,
+        )
+      );
+    })
     .map((analysis) => {
       const context = priceContextFor(result, analysis.game.title, analysis.game.currentPrice);
       return {
@@ -586,6 +592,23 @@ export function buildDailyDigest(
       .sort((a, b) => a.difference - b.difference)
       .slice(0, maxWishlistAlerts);
   }
+
+  // Summary deal statistics are derived from rendered deal cards only. This
+  // prevents a high-discount game that was rejected by rotation, eligibility,
+  // or metadata validation from being advertised as today's biggest deal.
+  const renderedDealTitles = new Set([
+    ...bestDeals.map((item) => titleKey(item.title)),
+    ...historicalLows.map((item) => titleKey(item.title)),
+    ...stillOnSale.map((item) => titleKey(item.title)),
+    ...wishlistAlerts.map((item) => titleKey(item.title)),
+  ]);
+  const biggestDiscount = analyses
+    .filter((analysis) => renderedDealTitles.has(titleKey(analysis.game.title)))
+    .filter((analysis) => isOnSale(analysis.game))
+    .map((analysis) => ({ title: analysis.game.title, percent: calculateDiscountPercent(analysis.game) }))
+    .sort((a, b) => b.percent - a.percent)[0];
+  const biggestDiscountPercent = biggestDiscount?.percent ?? 0;
+  const biggestDiscountTitle = biggestDiscount?.title;
 
   const statistics: DigestStatistics | undefined = showStatistics
     ? {

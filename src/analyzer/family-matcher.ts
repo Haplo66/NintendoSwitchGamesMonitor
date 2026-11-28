@@ -93,5 +93,22 @@ export function matchGameToProfiles(
   game: Game,
   profiles: FamilyProfile[],
 ): FamilyMatchResult[] {
-  return profiles.map((profile) => matchGameToProfile(game, profile));
+  const matches = profiles.map((profile) => matchGameToProfile(game, profile));
+  // A configured exclusion is a digest-wide safety rule: otherwise the same
+  // game could be rejected for the child profiles but reintroduced through an
+  // adult profile's recommendation or a deal section.
+  const globallyExcluded = new Set(
+    profiles.flatMap((profile) => profile.excludedGenres.map(normalizeGenre)),
+  );
+  const excludedHit = game.genres.find((genre) => globallyExcluded.has(normalizeGenre(genre)));
+  if (!excludedHit) return matches;
+  return matches.map((match) =>
+    match.matched
+      ? {
+          ...match,
+          matched: false,
+          reasons: [...match.reasons, `Genre "${excludedHit}" is globally excluded`],
+        }
+      : match,
+  );
 }

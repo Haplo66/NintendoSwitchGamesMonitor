@@ -4,7 +4,7 @@ import { analyzeGamesWith } from '../analyzer/analyze';
 import { applyHistoricalLowScore, calculateDiscountPercent } from '../analyzer/deal-score';
 import { createGameCollector } from '../collectors/collector-factory';
 import { GameCollector } from '../collectors/game-collector';
-import { filterBlacklistedGames } from '../config/blacklist';
+import { filterBlacklistedGames, filterExcludedGenres } from '../config/blacklist';
 import { loadAppConfig } from '../config/app-config';
 import {
   filterNotifiableGames,
@@ -177,7 +177,8 @@ export async function runMonitor(options: MonitorOptions = {}): Promise<MonitorR
   // Wishlist Watch, or notification generation. The "games checked" statistic
   // uses the full collection count, so blacklisting does not skew it.
   const checkedCount = games.length;
-  const analyzedGames = filterBlacklistedGames(games, config.blacklist);
+  const titleFilteredGames = filterBlacklistedGames(games, config.blacklist);
+  const analyzedGames = filterExcludedGenres(titleFilteredGames, config.familyProfiles);
   const blacklistedCount = checkedCount - analyzedGames.length;
   if (blacklistedCount > 0) {
     console.log(`Excluded ${blacklistedCount} blacklisted game(s) from analysis.`);

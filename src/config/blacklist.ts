@@ -2,6 +2,8 @@ import * as path from 'node:path';
 
 import { normalizeGameTitle } from '../collectors/nintendo-price-collector';
 import { Blacklist, BlacklistEntry, Game } from '../models';
+import { FamilyProfile } from '../models';
+import { normalizeGenre } from '../analyzer/family-matcher';
 import { ConfigError, loadJsonFile } from './json-loader';
 
 /**
@@ -163,4 +165,21 @@ export function filterBlacklistedGames(games: Game[], blacklist: BlacklistSource
     return games;
   }
   return games.filter((game) => !isGameBlacklisted(game.title, entries));
+}
+
+/**
+ * Applies the configured family genre exclusions as a global digest safety
+ * filter. A game excluded for every configured family must not be allowed to
+ * re-enter through a deal/history section. Missing genres are conservative:
+ * when exclusions exist, the game cannot be proven safe and is excluded.
+ */
+export function filterExcludedGenres(games: Game[], profiles: FamilyProfile[]): Game[] {
+  const excluded = new Set(
+    profiles.flatMap((profile) => profile.excludedGenres.map(normalizeGenre)),
+  );
+  if (excluded.size === 0) return games;
+  return games.filter((game) => {
+    if (game.genres.length === 0) return false;
+    return !game.genres.some((genre) => excluded.has(normalizeGenre(genre)));
+  });
 }
