@@ -79,6 +79,14 @@ function cooldownHistory(now: Date): string {
       price: 0,
       notifiedAt,
     },
+    {
+      gameId: 'mock-zelda-breath-of-the-wild',
+      title: 'The Legend of Zelda: Breath of the Wild',
+      notificationType: 'deal',
+      score: 100,
+      price: 39.99,
+      notifiedAt,
+    },
   ];
   return `${JSON.stringify({ records }, null, 2)}\n`;
 }

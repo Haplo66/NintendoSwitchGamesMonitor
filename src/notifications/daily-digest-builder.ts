@@ -6,6 +6,7 @@ import { evaluateDealQuality } from '../history/deal-quality';
 import { getPriceContext } from '../history/price-intelligence';
 import { isDealExposureExpired, BEST_DEAL_EXPOSURE_DAYS, STILL_ON_SALE_EXPOSURE_DAYS, daysSince } from '../config/notification-history-store';
 import { matchTitleToCandidates, matchTitlesToCandidates } from '../matching/title-matcher';
+import { normalizeGenre } from '../analyzer/family-matcher';
 import {
   DailyDigest,
   DigestBestDeal,
@@ -40,6 +41,8 @@ export interface BuildDailyDigestOptions {
    * Passed explicitly so deal-history-derived sections (e.g. Still On Sale) are
    * filtered even though analysis-based sections already exclude them. */
   blacklist?: BlacklistSource;
+  /** Normalized genre exclusions are enforced again at the final boundary. */
+  excludedGenres?: string[];
 }
 
 export interface RecommendationSelectionDiagnostics {
@@ -160,6 +163,7 @@ function buildStillOnSale(
   result: MonitorResult,
   isBlacklisted: (title: string) => boolean,
   highlightedAnalyses: GameAnalysis[],
+  isExcludedGame: (game: Game) => boolean = () => false,
 ): DigestStillOnSale[] {
   const highlightedTitles = new Set(highlightedAnalyses.map((analysis) => titleKey(analysis.game.title)));
   const gameByTitle = new Map(
@@ -181,7 +185,7 @@ function buildStillOnSale(
       continue;
     }
     const game = gameByTitle.get(titleKey(entry.gameTitle));
-    if (!game || !isOnSale(game)) {
+    if (!game || isExcludedGame(game) || !isOnSale(game)) {
       continue;
     }
     items.push({
@@ -335,6 +339,10 @@ export function buildDailyDigest(
     options.recommendedFamilyGamesLimit ??
     DEFAULT_DAILY_DIGEST_SETTINGS.recommendedFamilyGamesLimit;
   const isBlacklisted = makeBlacklistGuard(options.blacklist);
+  const excludedGenres = new Set((options.excludedGenres ?? []).map(normalizeGenre));
+  const isExcludedGenre = (analysis: GameAnalysis): boolean =>
+    analysis.game.genres.length === 0 ||
+    analysis.game.genres.some((genre) => excludedGenres.has(normalizeGenre(genre)));
   const hasBlacklist = options.blacklist !== undefined;
   // Analysis-based sections are normally already blacklist-filtered upstream at
   // collection time. Re-filtering here guarantees a blacklisted game never leaks
@@ -343,18 +351,24 @@ export function buildDailyDigest(
   const analyses = hasBlacklist
     ? result.analyses.filter((analysis) => !isBlacklisted(analysis.game.title))
     : result.analyses;
+  const genreSafeAnalyses = excludedGenres.size === 0
+    ? analyses
+    : analyses.filter((analysis) => !isExcludedGenre(analysis));
   const reportedAnalyses = hasBlacklist
     ? result.reportedAnalyses.filter((analysis) => !isBlacklisted(analysis.game.title))
     : result.reportedAnalyses;
+  const genreSafeReportedAnalyses = excludedGenres.size === 0
+    ? reportedAnalyses
+    : reportedAnalyses.filter((analysis) => !isExcludedGenre(analysis));
 
   // Highlight sections (Best Deals, Free Family Games, Historical Lows) reflect
   // every report-worthy deal, not just the ones newly notified this run. A game
   // skipped by cooldown is still a current deal worth showing, so we fold the
   // cooldown-skipped analyses in alongside the newly notified ones. Cooldown
   // semantics are unchanged: it only governs new notifications, not display.
-  const reportableAnalyses = [...reportedAnalyses];
+  const reportableAnalyses = [...genreSafeReportedAnalyses];
   for (const analysis of result.skippedByCooldownAnalyses) {
-    if (!isBlacklisted(analysis.game.title)) {
+    if (!isBlacklisted(analysis.game.title) && (excludedGenres.size === 0 || !isExcludedGenre(analysis))) {
       const key = titleKey(analysis.game.title);
       if (!reportableAnalyses.some((candidate) => titleKey(candidate.game.title) === key)) {
         reportableAnalyses.push(analysis);
@@ -362,8 +376,23 @@ export function buildDailyDigest(
     }
   }
 
-  const stillOnSale = buildStillOnSale(result, isBlacklisted, reportableAnalyses);
-  const wishlistWatch = buildWishlistWatch(result);
+  const stillOnSale = buildStillOnSale(
+    result,
+    isBlacklisted,
+    reportableAnalyses,
+    (game) => excludedGenres.size > 0 && (game.genres.length === 0 || game.genres.some((genre) => excludedGenres.has(normalizeGenre(genre)))),
+  );
+  const rawWishlistWatch = buildWishlistWatch(result);
+  const excludedTitleKeys = new Set(
+    [...result.analyses, ...result.wishlistGames]
+      .filter((analysisOrGame) => {
+        const game = 'game' in analysisOrGame ? analysisOrGame.game : analysisOrGame;
+        return excludedGenres.size > 0 && isExcludedGenre({ game, familyMatches: [], dealScore: { score: 0, reasons: [] } });
+      })
+      .map((analysisOrGame) => ('game' in analysisOrGame ? analysisOrGame.game.title : analysisOrGame.title))
+      .map(titleKey),
+  );
+  const wishlistWatch = rawWishlistWatch.filter((item) => !excludedTitleKeys.has(titleKey(item.title)));
   const wishlistGamesOnSale = wishlistWatch.filter(
     (item) => item.status === 'on-sale' || item.status === 'target-reached',
   ).length;
@@ -505,7 +534,7 @@ export function buildDailyDigest(
     ...bestDeals.map((item) => titleKey(item.title)),
     ...stillOnSale.map((item) => titleKey(item.title)),
   ] : []);
-  const recommendationCandidates = analyses.filter(
+  const recommendationCandidates = genreSafeAnalyses.filter(
     (analysis) =>
       analysis.game.currentPrice === 0 ||
       analysis.dealScore.score >= result.minDealScore ||

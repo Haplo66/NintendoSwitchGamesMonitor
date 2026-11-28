@@ -129,6 +129,7 @@ function digestSampleResult(): MonitorResult {
   const hollowKnightAnalysis = makeAnalysis(hollowKnight);
 
   return makeResult({
+    generatedAt: '2026-08-05T12:00:00.000Z',
     analyzedCount: 3,
     potentialMatchCount: 3,
     reportedCount: 2,

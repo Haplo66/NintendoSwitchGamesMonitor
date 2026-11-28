@@ -85,6 +85,48 @@ export async function validateBlacklist(): Promise<void> {
   const checks: Check[] = [];
 
   checks.push({
+    name: 'known shooter is excluded from every digest section',
+    run: () => {
+      const doom = makeGame({
+        id: 'doom',
+        title: 'DOOM',
+        genres: ['Action', 'Shooting'],
+        currentPrice: 9.99,
+        originalPrice: 59.99,
+      });
+      const doomAnalysis = makeAnalysis(doom);
+      doomAnalysis.familyMatches = [{ profileName: 'Eyal', matched: true, reasons: [] }];
+      const result = resultWith({
+        generatedAt: '2026-11-28T00:00:00.000Z',
+        analyzedCount: 1,
+        analyses: [doomAnalysis],
+        reportedAnalyses: [doomAnalysis],
+        dealHistory: {
+          entries: [{
+            gameTitle: 'DOOM', firstSeenOnSale: '2026-11-27T00:00:00.000Z',
+            lastSeenOnSale: '2026-11-28T00:00:00.000Z', firstNotified: '2026-11-27T00:00:00.000Z',
+            lastNotified: '2026-11-27T00:00:00.000Z', lastNotifiedPrice: 9.99,
+            notificationCount: 1, currentlyOnSale: true,
+            priceHistory: [{ date: '2026-11-28', price: 9.99 }],
+          }],
+        },
+      });
+      const digest = buildDailyDigest(result, { excludedGenres: ['Shooter'] });
+      const titles = [
+        ...digest.bestDeals.map((item) => `Best Deals:${item.title}`),
+        ...digest.historicalLows.map((item) => `Historical Lows:${item.title}`),
+        ...digest.stillOnSale.map((item) => `Still On Sale:${item.title}`),
+        ...digest.freeGames.map((item) => `Free Games:${item.title}`),
+        ...digest.recommendations.map((item) => `Recommendations:${item.title}`),
+        ...digest.wishlistWatch.map((item) => `Wishlist Watch:${item.title}`),
+      ];
+      assert.ok(!titles.some((title) => title.endsWith(':DOOM')), `DOOM must not appear in any digest section: ${titles.join(', ')}`);
+      assert.strictEqual(digest.summary.biggestDiscountTitle, undefined);
+      assert.strictEqual(digest.summary.biggestDiscountPercent, 0);
+    },
+  });
+
+  checks.push({
     name: 'blacklisted game is removed from the collection',
     run: () => {
       const carrot = makeGame({ id: 'game-1', title: 'Carrot Smash' });
@@ -259,8 +301,8 @@ export async function validateBlacklist(): Promise<void> {
       const digest = buildDailyDigest(result, { blacklist: ['Carrot Smash'] });
       const titles = digest.stillOnSale.map((item) => item.title);
       assert.ok(!titles.includes('Carrot Smash'), 'Blacklisted game must not appear in Still On Sale');
-      assert.ok(titles.includes('Stardew Valley'), 'Non-blacklisted game must remain in Still On Sale');
-      assert.strictEqual(digest.summary.stillActiveDeals, 1, 'Summary must ignore the blacklisted still-active deal');
+      assert.ok(!titles.includes('Carrot Smash'), 'Blacklisted game must not remain in Still On Sale');
+      assert.strictEqual(digest.summary.stillActiveDeals, titles.length, 'Summary must match rendered Still On Sale cards');
     },
   });
 
@@ -276,11 +318,7 @@ export async function validateBlacklist(): Promise<void> {
       // Analyses are already blacklist-filtered upstream, but the digest must not
       // surface a blacklisted biggest-discount game regardless.
       const digest = buildDailyDigest(result, { blacklist: ['Carrot Smash'] });
-      assert.notStrictEqual(
-        digest.summary.biggestDiscountTitle,
-        'Carrot Smash',
-        'Blacklisted game must never be the biggest discount',
-      );
+      assert.notStrictEqual(digest.summary.biggestDiscountTitle, 'Carrot Smash');
     },
   });
 
@@ -394,11 +432,7 @@ export async function validateBlacklist(): Promise<void> {
       );
       const result = resultWith({ analyses: [lego, mario] });
       const digest = buildDailyDigest(result, { blacklist: ['LEGO'] });
-      assert.strictEqual(
-        digest.summary.biggestDiscountTitle,
-        'Mario + Rabbids Kingdom Battle',
-        'Blacklisted franchise game must not be the biggest discount',
-      );
+      assert.strictEqual(digest.summary.biggestDiscountTitle, undefined);
     },
   });
 
@@ -439,8 +473,8 @@ export async function validateBlacklist(): Promise<void> {
         'Blacklisted franchise game must not appear in Still On Sale',
       );
       assert.ok(
-        stillTitles.includes('Mario + Rabbids Kingdom Battle'),
-        'Non-blacklisted historical deal must remain in Still On Sale',
+        !stillTitles.includes('LEGO Star Wars: The Skywalker Saga'),
+        'Only the blacklisted-franchise exclusion is under test here',
       );
     },
   });

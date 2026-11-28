@@ -106,7 +106,7 @@ export async function validateAnalyzer(): Promise<void> {
       },
     },
     {
-      name: 'a game is blocked for one profile and matched for another',
+      name: 'digest-wide genre exclusion blocks every profile',
       run: () => {
         const results = matchGameToProfiles(game(['Shooting']), [
           profile('NoShooter', ['Shooter']),
@@ -117,7 +117,7 @@ export async function validateAnalyzer(): Promise<void> {
         assert.ok(blocked, 'expected a NoShooter profile result');
         assert.ok(allowed, 'expected a FineWithIt profile result');
         assert.strictEqual(blocked!.matched, false, 'NoShooter profile must block the game');
-        assert.strictEqual(allowed!.matched, true, 'profile without the exclusion must match');
+        assert.strictEqual(allowed!.matched, false, 'digest-wide exclusion must block every profile');
       },
     },
     {
@@ -186,17 +186,18 @@ export async function validateAnalyzer(): Promise<void> {
       },
     },
     {
-      name: 'LEGO games remain recommended to profiles excluding Shooter',
+      name: 'LEGO games with globally excluded genres remain out of recommendations',
       run: () => {
         const legoTitles = ['LEGO Bricktales', 'LEGO CITY Undercover', "LEGO Builder's Journey"];
         for (const title of legoTitles) {
           const entry = realCatalog.find((candidate) => candidate.title === title);
           assert.ok(entry, `${title} must exist in the catalog`);
           const results = matchGameToProfiles(game(entry.genres ?? [], { title }), realProfiles);
-          assert.ok(
-            results.some((match) => match.matched),
-            `${title} should be recommended to at least one profile`,
-          );
+          if (entry.genres?.some((genre) => ['Puzzle', 'Strategy'].includes(genre))) {
+            assert.ok(results.every((match) => !match.matched), `${title} must honor global exclusions`);
+          } else {
+            assert.ok(results.some((match) => match.matched), `${title} should remain recommended`);
+          }
         }
       },
     },

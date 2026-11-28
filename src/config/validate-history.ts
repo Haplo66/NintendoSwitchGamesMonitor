@@ -206,6 +206,23 @@ const checks: Check[] = [
     },
   },
   {
+    name: 'persisted history survives consecutive executions and enforces cooldown',
+    run: () => {
+      const file = tempHistoryFile();
+      try {
+        const firstRun = reconcileDealHistory({ entries: [] }, [makeGame()], [makeGame()], new Date('2026-08-01T00:00:00.000Z'));
+        saveDealHistory(firstRun, file);
+        const restored = loadDealHistory(file);
+        const secondRun = reconcileDealHistory(restored, [makeGame()], [], new Date('2026-08-02T00:00:00.000Z'));
+        assert.strictEqual(secondRun.entries.length, 1);
+        assert.strictEqual(secondRun.entries[0].notificationCount, 1);
+        assert.strictEqual(filterNotifiableGames([makeAnalysis(makeGame())], restored, 7, new Date('2026-08-02T00:00:00.000Z')).length, 0);
+      } finally {
+        fs.rmSync(file, { force: true });
+      }
+    },
+  },
+  {
     name: 'when a sale ends the entry is kept but marked off-sale',
     run: () => {
       const existing: DealHistory = { entries: [makeEntry()] };
