@@ -4,7 +4,7 @@
       "gameTitle": "Call of Sniper Combat - WW2",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 0,
       "priceHistory": [
         {
@@ -17,7 +17,7 @@
       "gameTitle": "Carrot Smash",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -32,9 +32,9 @@
     {
       "gameTitle": "Celeste",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
       "currentlyOnSale": true,
-      "notificationCount": 1,
+      "notificationCount": 2,
       "priceHistory": [
         {
           "date": "2026-08-06",
@@ -42,14 +42,14 @@
         }
       ],
       "firstNotified": "2026-08-06T16:25:19.562Z",
-      "lastNotified": "2026-08-06T16:25:19.562Z",
+      "lastNotified": "2026-11-28T16:31:03.724Z",
       "lastNotifiedPrice": 4.99
     },
     {
       "gameTitle": "Dead Cells",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -65,7 +65,7 @@
       "gameTitle": "DOOM",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 0,
       "priceHistory": [
         {
@@ -78,7 +78,7 @@
       "gameTitle": "DungeonSmash - Medieval Dungeons",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -92,25 +92,22 @@
     },
     {
       "gameTitle": "Garden of the Greek Gods: Zeus, Poseidon & Hades Love Story",
-      "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "currentlyOnSale": false,
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
         {
           "date": "2026-08-06",
           "price": 10.36
         }
-      ],
-      "firstNotified": "2026-08-06T16:25:19.562Z",
-      "lastNotified": "2026-08-06T16:25:19.562Z",
-      "lastNotifiedPrice": 10.36
+      ]
     },
     {
       "gameTitle": "Hollow",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 0,
       "priceHistory": [
         {
@@ -123,7 +120,7 @@
       "gameTitle": "Hollow 2",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 0,
       "priceHistory": [
         {
@@ -136,7 +133,7 @@
       "gameTitle": "Johnny Trigger: Sniper",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 0,
       "priceHistory": [
         {
@@ -149,7 +146,7 @@
       "gameTitle": "Mario + Rabbids Kingdom Battle",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -165,7 +162,7 @@
       "gameTitle": "Megabonk Smash",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -181,7 +178,7 @@
       "gameTitle": "Monster Hunter Generations Ultimate",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -197,7 +194,7 @@
       "gameTitle": "Monster Hunter Rise",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -213,7 +210,7 @@
       "gameTitle": "Monster Hunter Stories",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -229,7 +226,7 @@
       "gameTitle": "Monster Hunter Stories 2: Wings of Ruin",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -244,7 +241,7 @@
     {
       "gameTitle": "OKAMI HD",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -260,24 +257,28 @@
     {
       "gameTitle": "Overcooked! All You Can Eat",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
       "currentlyOnSale": true,
-      "notificationCount": 1,
+      "notificationCount": 2,
       "priceHistory": [
         {
           "date": "2026-08-06",
           "price": 11.99
+        },
+        {
+          "date": "2026-11-28",
+          "price": 9.99
         }
       ],
       "firstNotified": "2026-08-07T14:26:16.898Z",
-      "lastNotified": "2026-08-07T14:26:16.898Z",
-      "lastNotifiedPrice": 11.99
+      "lastNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotifiedPrice": 9.99
     },
     {
       "gameTitle": "Smash it Wild",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 0,
       "priceHistory": [
         {
@@ -289,7 +290,7 @@
     {
       "gameTitle": "Smash Rush",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -306,7 +307,7 @@
       "gameTitle": "Smashroom",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -322,7 +323,7 @@
       "gameTitle": "Sniper Strike 3D - Secret elite mission warfare \"GHOST SQUAD\"",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 0,
       "priceHistory": [
         {
@@ -335,7 +336,7 @@
       "gameTitle": "Tetris Forever",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -350,7 +351,7 @@
     {
       "gameTitle": "The Elder Scrolls V: Skyrim",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -367,7 +368,7 @@
       "gameTitle": "The GhostX : Sniper Simulator (Tactical Shooting & Eliminator)",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 0,
       "priceHistory": [
         {
@@ -380,7 +381,7 @@
       "gameTitle": "Yooka-Laylee and the Impossible Lair",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -396,12 +397,235 @@
       "gameTitle": "Zombie Sniper Shooter - Stickman War",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 0,
       "priceHistory": [
         {
           "date": "2026-08-06",
           "price": 2.99
+        }
+      ]
+    },
+    {
+      "gameTitle": "A Guide to Personal Finance: How to Manage Your Money",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 0,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 2.09
+        }
+      ]
+    },
+    {
+      "gameTitle": "DARK SOULS: REMASTERED",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 0,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 19.99
+        }
+      ]
+    },
+    {
+      "gameTitle": "Donkey Kong Country Returns HD",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 0,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 41.99
+        }
+      ]
+    },
+    {
+      "gameTitle": "Kirby and the Forgotten Land",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 1,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 41.99
+        }
+      ],
+      "firstNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotifiedPrice": 41.99,
+      "exposureHistory": [
+        {
+          "date": "2026-11-28",
+          "sections": [
+            "Wishlist Watch",
+            "Recommendations"
+          ]
+        }
+      ]
+    },
+    {
+      "gameTitle": "Persona 3 Portable",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 0,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 9.99
+        }
+      ]
+    },
+    {
+      "gameTitle": "Persona 4 Golden",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 0,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 9.99
+        }
+      ]
+    },
+    {
+      "gameTitle": "SEGA AGES Sonic The Hedgehog",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 1,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 2.39
+        }
+      ],
+      "firstNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotifiedPrice": 2.39,
+      "exposureHistory": [
+        {
+          "date": "2026-11-28",
+          "sections": [
+            "Historical Lows"
+          ]
+        }
+      ]
+    },
+    {
+      "gameTitle": "SEGA AGES Sonic The Hedgehog 2",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 1,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 2.39
+        }
+      ],
+      "firstNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotifiedPrice": 2.39,
+      "exposureHistory": [
+        {
+          "date": "2026-11-28",
+          "sections": [
+            "Historical Lows"
+          ]
+        }
+      ]
+    },
+    {
+      "gameTitle": "Sonic Colors: Ultimate",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 1,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 11.99
+        }
+      ],
+      "firstNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotifiedPrice": 11.99,
+      "exposureHistory": [
+        {
+          "date": "2026-11-28",
+          "sections": [
+            "Historical Lows"
+          ]
+        }
+      ]
+    },
+    {
+      "gameTitle": "SONIC X SHADOW GENERATIONS",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 1,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 12.49
+        }
+      ],
+      "firstNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotifiedPrice": 12.49,
+      "exposureHistory": [
+        {
+          "date": "2026-11-28",
+          "sections": [
+            "Historical Lows"
+          ]
+        }
+      ]
+    },
+    {
+      "gameTitle": "Team Sonic Racing",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 1,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 8.99
+        }
+      ],
+      "firstNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotified": "2026-11-28T16:31:03.724Z",
+      "lastNotifiedPrice": 8.99,
+      "exposureHistory": [
+        {
+          "date": "2026-11-28",
+          "sections": [
+            "Historical Lows"
+          ]
+        }
+      ]
+    },
+    {
+      "gameTitle": "Xenoblade Chronicles Definitive Edition",
+      "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
+      "lastSeenOnSale": "2026-11-28T16:31:03.724Z",
+      "currentlyOnSale": true,
+      "notificationCount": 0,
+      "priceHistory": [
+        {
+          "date": "2026-11-28",
+          "price": 41.99
         }
       ]
     }
