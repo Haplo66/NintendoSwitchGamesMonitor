@@ -33,7 +33,7 @@
       "gameTitle": "Celeste",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
       "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 2,
       "priceHistory": [
         {
@@ -48,7 +48,7 @@
     {
       "gameTitle": "Dead Cells",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -90,7 +90,7 @@
     {
       "gameTitle": "Garden of the Greek Gods: Zeus, Poseidon & Hades Love Story",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -238,7 +238,7 @@
     {
       "gameTitle": "OKAMI HD",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -254,7 +254,7 @@
     {
       "gameTitle": "Overcooked! All You Can Eat",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 2,
       "priceHistory": [
@@ -287,7 +287,7 @@
     {
       "gameTitle": "Smash Rush",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -348,7 +348,7 @@
     {
       "gameTitle": "The Elder Scrolls V: Skyrim",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -406,7 +406,7 @@
     {
       "gameTitle": "A Guide to Personal Finance: How to Manage Your Money",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -419,7 +419,7 @@
     {
       "gameTitle": "DARK SOULS: REMASTERED",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -432,7 +432,7 @@
     {
       "gameTitle": "Donkey Kong Country Returns HD",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -445,7 +445,7 @@
     {
       "gameTitle": "Kirby and the Forgotten Land",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -478,13 +478,20 @@
             "Best Deals",
             "Wishlist Watch"
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "sections": [
+            "Best Deals",
+            "Wishlist Watch"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Persona 3 Portable",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -497,7 +504,7 @@
     {
       "gameTitle": "Persona 4 Golden",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -510,7 +517,7 @@
     {
       "gameTitle": "SEGA AGES Sonic The Hedgehog",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -537,6 +544,12 @@
         },
         {
           "date": "2026-11-30",
+          "sections": [
+            "Historical Lows"
+          ]
+        },
+        {
+          "date": "2026-12-02",
           "sections": [
             "Historical Lows"
           ]
@@ -546,7 +559,7 @@
     {
       "gameTitle": "SEGA AGES Sonic The Hedgehog 2",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -576,13 +589,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Sonic Colors: Ultimate",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -612,13 +631,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "SONIC X SHADOW GENERATIONS",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -648,13 +673,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Team Sonic Racing",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -684,13 +715,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Xenoblade Chronicles Definitive Edition",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -703,7 +740,7 @@
     {
       "gameTitle": "Geometric Sniper Z",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -716,7 +753,7 @@
     {
       "gameTitle": "Overcooked Special Edition",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-11-30T19:36:55.696Z",
+      "lastSeenOnSale": "2026-12-02T03:18:38.992Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -731,6 +768,12 @@
       "exposureHistory": [
         {
           "date": "2026-11-30",
+          "sections": [
+            "Historical Lows"
+          ]
+        },
+        {
+          "date": "2026-12-02",
           "sections": [
             "Historical Lows"
           ]
