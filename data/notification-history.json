@@ -48,7 +48,7 @@
     {
       "gameTitle": "Dead Cells",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-12-04T15:12:39.160Z",
+      "lastSeenOnSale": "2026-12-05T15:51:13.003Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -73,19 +73,16 @@
     },
     {
       "gameTitle": "DungeonSmash - Medieval Dungeons",
-      "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-08-07T16:04:43.618Z",
-      "currentlyOnSale": false,
+      "firstSeenOnSale": "2026-12-05T15:51:12.996Z",
+      "lastSeenOnSale": "2026-12-05T15:51:13.003Z",
+      "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
         {
           "date": "2026-08-06",
           "price": 2.99
         }
-      ],
-      "firstNotified": "2026-08-06T16:25:19.562Z",
-      "lastNotified": "2026-08-06T16:25:19.562Z",
-      "lastNotifiedPrice": 2.99
+      ]
     },
     {
       "gameTitle": "Garden of the Greek Gods: Zeus, Poseidon & Hades Love Story",
@@ -238,7 +235,7 @@
     {
       "gameTitle": "OKAMI HD",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-12-04T15:12:39.160Z",
+      "lastSeenOnSale": "2026-12-05T15:51:13.003Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -254,7 +251,7 @@
     {
       "gameTitle": "Overcooked! All You Can Eat",
       "firstSeenOnSale": "2026-08-06T16:25:19.562Z",
-      "lastSeenOnSale": "2026-12-04T15:12:39.160Z",
+      "lastSeenOnSale": "2026-12-05T15:51:13.003Z",
       "currentlyOnSale": true,
       "notificationCount": 2,
       "priceHistory": [
@@ -406,7 +403,7 @@
     {
       "gameTitle": "A Guide to Personal Finance: How to Manage Your Money",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-12-04T15:12:39.160Z",
+      "lastSeenOnSale": "2026-12-05T15:51:13.003Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -494,6 +491,12 @@
         },
         {
           "date": "2026-12-04",
+          "sections": [
+            "Wishlist Watch"
+          ]
+        },
+        {
+          "date": "2026-12-05",
           "sections": [
             "Wishlist Watch"
           ]
@@ -752,7 +755,7 @@
     {
       "gameTitle": "Geometric Sniper Z",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-12-04T15:12:39.160Z",
+      "lastSeenOnSale": "2026-12-05T15:51:13.003Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -765,7 +768,7 @@
     {
       "gameTitle": "Overcooked Special Edition",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-12-04T15:12:39.160Z",
+      "lastSeenOnSale": "2026-12-05T15:51:13.003Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -798,6 +801,12 @@
         },
         {
           "date": "2026-12-04",
+          "sections": [
+            "Historical Lows"
+          ]
+        },
+        {
+          "date": "2026-12-05",
           "sections": [
             "Historical Lows"
           ]
