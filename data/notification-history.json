@@ -48,7 +48,7 @@
     {
       "gameTitle": "Dead Cells",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-12-08T18:55:35.628Z",
+      "lastSeenOnSale": "2026-12-09T21:30:27.618Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -74,7 +74,7 @@
     {
       "gameTitle": "DungeonSmash - Medieval Dungeons",
       "firstSeenOnSale": "2026-12-05T15:51:12.996Z",
-      "lastSeenOnSale": "2026-12-08T18:55:35.628Z",
+      "lastSeenOnSale": "2026-12-09T21:30:27.618Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -403,7 +403,7 @@
     {
       "gameTitle": "A Guide to Personal Finance: How to Manage Your Money",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-12-08T18:55:35.628Z",
+      "lastSeenOnSale": "2026-12-09T21:30:27.618Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -515,6 +515,12 @@
         },
         {
           "date": "2026-12-08",
+          "sections": [
+            "Wishlist Watch"
+          ]
+        },
+        {
+          "date": "2026-12-09",
           "sections": [
             "Wishlist Watch"
           ]
@@ -773,7 +779,7 @@
     {
       "gameTitle": "Geometric Sniper Z",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-12-08T18:55:35.628Z",
+      "lastSeenOnSale": "2026-12-09T21:30:27.618Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -786,7 +792,7 @@
     {
       "gameTitle": "Overcooked Special Edition",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-12-08T18:55:35.628Z",
+      "lastSeenOnSale": "2026-12-09T21:30:27.618Z",
       "currentlyOnSale": true,
       "notificationCount": 2,
       "priceHistory": [
@@ -846,13 +852,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Gem Smashers",
       "firstSeenOnSale": "2026-12-07T20:01:46.384Z",
-      "lastSeenOnSale": "2026-12-08T18:55:35.628Z",
+      "lastSeenOnSale": "2026-12-09T21:30:27.618Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -876,13 +888,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Supersonic Tank Cats",
       "firstSeenOnSale": "2026-12-07T20:01:46.384Z",
-      "lastSeenOnSale": "2026-12-08T18:55:35.628Z",
+      "lastSeenOnSale": "2026-12-09T21:30:27.618Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
