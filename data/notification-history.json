@@ -48,7 +48,7 @@
     {
       "gameTitle": "Dead Cells",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -74,7 +74,7 @@
     {
       "gameTitle": "DungeonSmash - Medieval Dungeons",
       "firstSeenOnSale": "2026-12-05T15:51:12.996Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -155,7 +155,7 @@
     {
       "gameTitle": "Megabonk Smash",
       "firstSeenOnSale": "2026-12-11T23:48:50.002Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -400,7 +400,7 @@
     {
       "gameTitle": "A Guide to Personal Finance: How to Manage Your Money",
       "firstSeenOnSale": "2026-11-28T16:31:03.716Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -536,6 +536,12 @@
         },
         {
           "date": "2026-12-12",
+          "sections": [
+            "Wishlist Watch"
+          ]
+        },
+        {
+          "date": "2026-12-13",
           "sections": [
             "Wishlist Watch"
           ]
@@ -794,7 +800,7 @@
     {
       "gameTitle": "Geometric Sniper Z",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -807,7 +813,7 @@
     {
       "gameTitle": "Overcooked Special Edition",
       "firstSeenOnSale": "2026-11-30T19:36:55.690Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 2,
       "priceHistory": [
@@ -891,13 +897,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-13",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Gem Smashers",
       "firstSeenOnSale": "2026-12-07T20:01:46.384Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -945,13 +957,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-13",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Supersonic Tank Cats",
       "firstSeenOnSale": "2026-12-07T20:01:46.384Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -964,7 +982,7 @@
     {
       "gameTitle": "The Men of Yoshiwara: Kikuya",
       "firstSeenOnSale": "2026-12-10T23:17:54.141Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -994,13 +1012,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-13",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "The Men of Yoshiwara: Ohgiya",
       "firstSeenOnSale": "2026-12-10T23:17:54.141Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -1030,19 +1054,49 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-13",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Hades Uprising",
       "firstSeenOnSale": "2026-12-11T23:48:50.002Z",
-      "lastSeenOnSale": "2026-12-12T22:34:59.854Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
         {
           "date": "2026-12-11",
           "price": 2.49
+        }
+      ]
+    },
+    {
+      "gameTitle": "Spyro Reignited Trilogy",
+      "firstSeenOnSale": "2026-12-13T22:03:33.731Z",
+      "lastSeenOnSale": "2026-12-13T22:03:33.737Z",
+      "currentlyOnSale": true,
+      "notificationCount": 1,
+      "priceHistory": [
+        {
+          "date": "2026-12-13",
+          "price": 9.99
+        }
+      ],
+      "firstNotified": "2026-12-13T22:03:33.737Z",
+      "lastNotified": "2026-12-13T22:03:33.737Z",
+      "lastNotifiedPrice": 9.99,
+      "exposureHistory": [
+        {
+          "date": "2026-12-13",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     }
