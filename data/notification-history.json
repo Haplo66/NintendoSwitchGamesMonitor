@@ -156,7 +156,7 @@
       "gameTitle": "Megabonk Smash",
       "firstSeenOnSale": "2026-12-11T23:48:50.002Z",
       "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
-      "currentlyOnSale": true,
+      "currentlyOnSale": false,
       "notificationCount": 1,
       "priceHistory": [
         {
@@ -297,7 +297,7 @@
     {
       "gameTitle": "Smashroom",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 2,
       "priceHistory": [
@@ -324,6 +324,12 @@
         },
         {
           "date": "2026-12-24",
+          "sections": [
+            "Best Deals"
+          ]
+        },
+        {
+          "date": "2026-12-25",
           "sections": [
             "Best Deals"
           ]
@@ -622,6 +628,12 @@
         },
         {
           "date": "2026-12-24",
+          "sections": [
+            "Wishlist Watch"
+          ]
+        },
+        {
+          "date": "2026-12-25",
           "sections": [
             "Wishlist Watch"
           ]
@@ -1067,7 +1079,7 @@
     {
       "gameTitle": "Supersonic Tank Cats",
       "firstSeenOnSale": "2026-12-07T20:01:46.384Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1080,9 +1092,9 @@
     {
       "gameTitle": "The Men of Yoshiwara: Kikuya",
       "firstSeenOnSale": "2026-12-10T23:17:54.141Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
-      "notificationCount": 2,
+      "notificationCount": 3,
       "priceHistory": [
         {
           "date": "2026-12-10",
@@ -1090,7 +1102,7 @@
         }
       ],
       "firstNotified": "2026-12-10T23:17:54.148Z",
-      "lastNotified": "2026-12-18T13:10:03.278Z",
+      "lastNotified": "2026-12-25T14:10:30.075Z",
       "lastNotifiedPrice": 5.99,
       "exposureHistory": [
         {
@@ -1176,9 +1188,9 @@
     {
       "gameTitle": "The Men of Yoshiwara: Ohgiya",
       "firstSeenOnSale": "2026-12-10T23:17:54.141Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
-      "notificationCount": 2,
+      "notificationCount": 3,
       "priceHistory": [
         {
           "date": "2026-12-10",
@@ -1186,7 +1198,7 @@
         }
       ],
       "firstNotified": "2026-12-10T23:17:54.148Z",
-      "lastNotified": "2026-12-18T13:10:03.278Z",
+      "lastNotified": "2026-12-25T14:10:30.075Z",
       "lastNotifiedPrice": 4.49,
       "exposureHistory": [
         {
@@ -1272,7 +1284,7 @@
     {
       "gameTitle": "Hades Uprising",
       "firstSeenOnSale": "2026-12-11T23:48:50.002Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1285,7 +1297,7 @@
     {
       "gameTitle": "Spyro Reignited Trilogy",
       "firstSeenOnSale": "2026-12-13T22:03:33.731Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 2,
       "priceHistory": [
@@ -1363,13 +1375,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Pickleball Smash",
       "firstSeenOnSale": "2026-12-16T17:27:58.214Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 2,
       "priceHistory": [
@@ -1435,13 +1453,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Overcooked! 2",
       "firstSeenOnSale": "2026-12-17T13:37:30.877Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 2,
       "priceHistory": [
@@ -1501,13 +1525,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Ninja Smasher!",
       "firstSeenOnSale": "2026-12-18T13:10:03.272Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1520,7 +1550,7 @@
     {
       "gameTitle": "Terraria",
       "firstSeenOnSale": "2026-12-18T13:10:03.272Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1533,7 +1563,7 @@
     {
       "gameTitle": "The Edge of Allegoria",
       "firstSeenOnSale": "2026-12-18T13:10:03.272Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1546,7 +1576,7 @@
     {
       "gameTitle": "Smashy Road: Wanted 2",
       "firstSeenOnSale": "2026-12-19T12:38:37.964Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -1594,13 +1624,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Undertale",
       "firstSeenOnSale": "2026-12-19T12:38:37.964Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1613,7 +1649,7 @@
     {
       "gameTitle": "A Hat in Time",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1626,7 +1662,7 @@
     {
       "gameTitle": "Crash Bandicoot 4: It's About Time",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -1656,13 +1692,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Crash Bandicoot N. Sane Trilogy",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1675,7 +1717,7 @@
     {
       "gameTitle": "Diablo III: Eternal Collection",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -1693,13 +1735,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1712,7 +1760,7 @@
     {
       "gameTitle": "Golf Story",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -1742,13 +1790,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Legolast Tiny Builder",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1761,7 +1815,7 @@
     {
       "gameTitle": "Mina the Hollower",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1774,7 +1828,7 @@
     {
       "gameTitle": "Minecraft",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1787,7 +1841,7 @@
     {
       "gameTitle": "Minecraft Dungeons",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1800,7 +1854,7 @@
     {
       "gameTitle": "Octopath Traveler",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1813,7 +1867,7 @@
     {
       "gameTitle": "OCTOPATH TRAVELER 0",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1826,7 +1880,7 @@
     {
       "gameTitle": "OCTOPATH TRAVELER II",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1839,7 +1893,7 @@
     {
       "gameTitle": "Ori and the Blind Forest: Definitive Edition",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -1869,13 +1923,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Ori and the Will of the Wisps",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -1905,13 +1965,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Persona 4 Arena Ultimax",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -1941,13 +2007,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Persona 5 Royal",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -1977,13 +2049,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Shovel Knight Dig",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -1996,7 +2074,7 @@
     {
       "gameTitle": "Shovel Knight Showdown",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2009,7 +2087,7 @@
     {
       "gameTitle": "Shovel Knight: King of Cards",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2022,7 +2100,7 @@
     {
       "gameTitle": "Shovel Knight: Shovel of Hope",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2035,7 +2113,7 @@
     {
       "gameTitle": "Shovel Knight: Specter of Torment",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2048,7 +2126,7 @@
     {
       "gameTitle": "Shovel Knight: Treasure Trove",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2061,7 +2139,7 @@
     {
       "gameTitle": "SONIC FORCES",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2074,7 +2152,7 @@
     {
       "gameTitle": "Sonic Frontiers",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2087,7 +2165,7 @@
     {
       "gameTitle": "Sonic Mania",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2100,7 +2178,7 @@
     {
       "gameTitle": "Sonic Origins",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -2130,13 +2208,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Sonic Racing: CrossWorlds",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2149,7 +2233,7 @@
     {
       "gameTitle": "SONIC SUPERSTARS",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -2179,13 +2263,19 @@
           "sections": [
             "Best Deals"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Best Deals"
+          ]
         }
       ]
     },
     {
       "gameTitle": "The Witcher 3: Wild Hunt - Complete Edition",
       "firstSeenOnSale": "2026-12-22T14:28:15.138Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
@@ -2198,7 +2288,7 @@
     {
       "gameTitle": "Hades",
       "firstSeenOnSale": "2026-12-24T14:13:25.952Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 1,
       "priceHistory": [
@@ -2216,13 +2306,19 @@
           "sections": [
             "Historical Lows"
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "sections": [
+            "Historical Lows"
+          ]
         }
       ]
     },
     {
       "gameTitle": "Hades II",
       "firstSeenOnSale": "2026-12-24T14:13:25.952Z",
-      "lastSeenOnSale": "2026-12-24T14:13:25.960Z",
+      "lastSeenOnSale": "2026-12-25T14:10:30.075Z",
       "currentlyOnSale": true,
       "notificationCount": 0,
       "priceHistory": [
